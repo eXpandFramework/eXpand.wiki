@@ -1,7 +1,5 @@
 [eXpandFramework in Scott Hanselman](http://www.hanselminutes.com/297/framework-series-the-expand-framework-with-apostolis-bekiaris)
 
-[How to debug eXpandFramework](http://apobekiaris.blogspot.gr/2014/07/how-to-debug-expandframework.html)
-
 **Instalation**
 
 Get eXpandFramework from the [download page](http://www.expandframework.com/downloads) and chose your installation flavor.
