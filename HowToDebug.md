@@ -1,7 +1,9 @@
 _eXpandFramework_ debugging for each of the distribution channel.
 
+In you Visual Studio IDE go to `Tools\Options\Debugging\` and `Enable source server support`
+
 #### From the sources
-If you download the sources you need to run the buildall64.cmd file located in the root folder. The batch will generate the symbol files (pdb) and will register the assemblies in the GAC. Debugging is enabled by default since symbols and sources are in place.
+If you download the sources you need to run the go.ps1 file located in the root folder. The batch will generate the symbol files (pdb) and will register the assemblies in the GAC. Debugging is enabled by default since symbols and sources are in place.
 #### From the Nuget packages
 _eXpandFramework_ is distributed through Nuget and since version 14.1.4.8 and with the excellent [GitHubLink](https://github.com/GeertvanHorrik/GitHubLink) project provides frictionless debug experience as long as Symbol Server support is enabled under your VS/Options/Debugging settings. The symbols are in the same nuget package with the dll so expect the package size to be at least double in size. We will consider a better implementation if there are requests. GitHubLink patches the symbols so to request the assembly sources from the online GitHub repo so there is not need to have the sources in place.
 #### The Binaries / The Installer
