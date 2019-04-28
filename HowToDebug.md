@@ -1,4 +1,4 @@
-_eXpandFramework_ debugging for each of the distribution channel.
+_eXpandFramework_ debugging for each of the distribution channel. (see also [Efficient package managment](https://github.com/eXpandFramework/DevExpress.XAF/wiki/Efficient-package-management))
 
 In you Visual Studio IDE go to `Tools\Options\Debugging\` and `Enable source server support`
 
