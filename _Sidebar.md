@@ -9,3 +9,5 @@
 **Fork the project to extend and contribute.**
 
 [![GitHub forks](https://img.shields.io/github/forks/eXpandFramework/eXpand.svg)](https://github.com/eXpandFramework/eXpand/network) 
+
+Additional Low Dependency, well documented, well test standalone modules available from [DevExpress.XAF](https://github.com/eXpandFramework/DevExpress.XAF) repository.
