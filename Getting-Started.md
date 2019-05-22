@@ -1,6 +1,4 @@
-[eXpandFramework in Scott Hanselman](http://www.hanselminutes.com/297/framework-series-the-expand-framework-with-apostolis-bekiaris)
-
-**Additional standalone well documented/tested modules that work with ALL XAF versions and may not distributed from this repository can be found at [DevExpresss.XAF](https://github.com/eXpandFramework/DevExpress.XAF) repository.**
+Additional **standalone well documented/tested modules** that work with **ALL XAF versions** and are integrated into the modules of this repository can be found at [DevExpresss.XAF](https://github.com/eXpandFramework/DevExpress.XAF).
 
 **Instalation**
 
