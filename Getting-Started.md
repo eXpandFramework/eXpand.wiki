@@ -2,7 +2,7 @@ Additional **standalone well documented/tested modules** that work with **ALL XA
 
 **Instalation**
 
-Get eXpandFramework from the [download page](http://www.expandframework.com/downloads) and chose your installation flavor.
+Get eXpandFramework from the [download page](https://github.com/eXpandFramework/eXpand/releases) and chose your installation flavor.
 
 * The installer  adds the assemblies in the GAC, adds components in the toolbox includes the sources, adds a registry entry @ HKLM/Software/Wow6432Node/Microsoft/.NetFramework/AssemblyFolders/Xpand and installs the Xpand.VSIX package. You can install a module by performing any of the following actions.
  1. Drag & drop from the toolbox on a module designer. (The first time you open the toolbox it will populate all components and it may take some time.)\
