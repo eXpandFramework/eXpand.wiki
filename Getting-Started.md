@@ -1,6 +1,6 @@
 Additional **standalone well documented/tested modules** that work with **ALL XAF versions** and are integrated into the modules of this repository can be found at [DevExpresss.XAF](https://github.com/eXpandFramework/DevExpress.XAF).
 
-**Instalation**
+**Installation**
 
 Get eXpandFramework from the [download page](https://github.com/eXpandFramework/eXpand/releases) and chose your installation flavor.
 
